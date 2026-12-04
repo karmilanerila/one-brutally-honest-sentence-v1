@@ -78,7 +78,7 @@ Gate pola pemenang: (a) objek spesifik YA — bank statement, $214.17, datacente
 
 ## Commit / push
 
-- Commit: (diisi setelah push)
+- Commit: 117ecee1d1816689bd405cda43c1718b2632e8e6 (pushed, remote HEAD matches; About verified: homepage + topic makefun)
 - Repo GitHub: karmilanerila/one-brutally-honest-sentence-v1, branch main
 - README: 3 badge live make.fun (/badge/, bukan /api/badge/) + footer ?ref=h379tqrk
 - About: homepage https://make.fun/c/u-coral-puffin-64-5894-one-brutally-honest-sentence-c9fedea1 + topic makefun (set via gh repo edit, verifikasi via gh repo view)
